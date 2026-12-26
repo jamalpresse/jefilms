@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>JE FILMS</title>
+<meta name="description" content="JE FILMS, société de production de cinéma à Casablanca depuis 2013. Longs métrages : Au pays des merveilles, Triple A.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10171d">
+<meta property="og:url" content="https://jamalpresse.github.io/jefilms/"><meta property="og:image" content="https://jamalpresse.github.io/jefilms/assets/hero-ending.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="JE FILMS"><meta property="og:description" content="Société de production de cinéma à Casablanca depuis 2013."><meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.png">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(assets/barlow-latin-400-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(assets/barlow-latin-500-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(assets/barlow-latin-600-normal.woff2)}
+@font-face{font-family:"Bebas Neue";font-display:swap;src:url(assets/bebas-neue-latin-400-normal.woff2)}
+:root{color-scheme:dark;--canvas:#10171d;--wall:#191815;--snow:#dfe6ea;--ink:#10171d;--text:#eef1f1;--soft:#b6c0c5;--lime:#aecd0a;--lamp:#f6b95c;--g:max(5vw,20px);--e:cubic-bezier(.2,.7,.2,1);--tsh:0 1px 2px rgba(6,10,14,.9),0 3px 14px rgba(6,10,14,.7),0 10px 44px rgba(6,10,14,.7)}
+*{box-sizing:border-box;min-width:0}
+html,body{overflow-x:hidden;overflow-x:clip}html{scroll-padding-top:60px}
+body{margin:0;background:var(--canvas);color:var(--text);font:17px/1.55 Barlow,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3,.hd{font-family:"Bebas Neue",Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:.94;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--lime);outline-offset:4px}
+.in{max-width:1240px;margin:auto}
+html[lang=fr] .en,html[lang=en] .fr{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--lime);color:var(--ink);font-weight:600;font-size:18px;text-decoration:none;transition:background .3s var(--e)}
+.btn:hover{background:var(--text)}.btn.ink{background:var(--ink);color:var(--text)}.btn.ink:hover{background:#2a3741}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.skip{position:fixed;left:12px;top:-80px;z-index:20;background:var(--lime);color:var(--ink);padding:12px 18px}.skip:focus{top:12px}
+header{position:fixed;inset:0 0 auto;z-index:9;padding:0 var(--g);height:60px;display:flex;align-items:center;gap:clamp(12px,3vw,34px);transition:background .5s var(--e)}
+header.solid{background:var(--canvas)}
+header img{height:44px;width:auto}
+header nav{display:flex;gap:clamp(10px,2.6vw,32px);margin-left:auto}
+header nav a,#lang{display:flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none;white-space:nowrap;text-shadow:var(--tsh)}
+header.solid nav a{text-shadow:none}header nav a:hover{color:var(--lime)}
+#lang{font:600 16px Barlow,Arial,sans-serif;background:none;color:inherit;border:0;padding:0 6px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}#lang:hover{color:var(--lime)}
+@media(max-width:430px){header nav a{font-size:15px}}
+</style>
+<a class="skip" href="#main"><span class="fr">Aller au contenu</span><span class="en">Skip to content</span></a>
+<header id="top"><a href="#accueil" aria-label="JE FILMS"><img src="assets/logo.png" alt="JE FILMS" width="27" height="44"></a>
+<nav aria-label="Menu"><a href="#films">Films</a><a href="#societe"><span class="fr">Société</span><span class="en">Company</span></a><a href="#contact">Contact</a></nav>
+<button id="lang" type="button" aria-label="Switch to English">EN</button></header>
+<main id="main" tabindex="-1">
+
+<style>
+#accueil{position:relative;height:800vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--canvas)}
+.poster,.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:center/cover}
+.stage video{opacity:0;transition:opacity .7s var(--e);will-change:transform}.video-ready video{opacity:1}
+.scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(8,13,18,.6),rgba(8,13,18,0) 22%),radial-gradient(ellipse 120% 90% at 50% 45%,rgba(8,13,18,0) 45%,rgba(8,13,18,.5) 100%)}
+.band{position:absolute;right:0;top:0;bottom:0;width:56%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px var(--g) 60px 4%;opacity:0;visibility:hidden;text-shadow:var(--tsh)}
+.band::before{content:"";position:absolute;inset:-12% -30% -12% -34%;pointer-events:none;opacity:calc(.25 + .75*var(--k,1));background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba(6,11,16,var(--a,.6)) 0%,rgba(6,11,16,calc(var(--a,.6)*.8)) 50%,rgba(6,11,16,0) 100%)}
+.band>*{position:relative}
+.band.up{justify-content:flex-start;padding-top:17vh}.band.up::before{background:radial-gradient(ellipse 50% 46% at 50% 36%,rgba(6,11,16,var(--a,.6)) 0%,rgba(6,11,16,calc(var(--a,.6)*.75)) 50%,rgba(6,11,16,0) 100%)}
+.band .hd{font-size:clamp(50px,6.7vw,118px)}
+.band p{font-size:clamp(18px,1.55vw,23px);font-weight:500;max-width:32ch;margin-top:18px;opacity:clamp(0,(var(--k,1) - .6)*3,1)}
+.band.end{width:45%;padding-left:3%}.band.end .hd{font-size:clamp(42px,5.4vw,100px)}
+.band .btn{text-shadow:none;margin-top:26px;opacity:clamp(0,(var(--k,1) - .75)*4,1)}
+.w{display:inline-block;--c:clamp(0,(var(--k,1) - var(--th,0))*2.8,1);opacity:var(--c)}
+.rise .w{transform:translateY(calc((1 - var(--c))*34px))}
+.fall .w{transform:translate(calc((1 - var(--c))*var(--jx,0px)),calc((1 - var(--c))*-46px)) rotate(calc((1 - var(--c))*var(--jr,0deg)))}
+.near .w{transform:scale(calc(.62 + .38*var(--c)));transform-origin:0 100%}
+.ring{position:absolute;right:var(--g);bottom:26px;width:44px;height:44px;color:var(--text);transform:rotate(-90deg);transition:opacity .6s}.ring circle{stroke-dashoffset:var(--ld,126);transition:stroke-dashoffset .2s}.video-ready .ring,.video-failed .ring{opacity:0}
+.cue{position:absolute;left:var(--g);bottom:30px;font-weight:500;text-shadow:var(--tsh);transition:opacity .5s}
+.tag{position:absolute;left:0;bottom:0;padding:5px 12px;font-size:13px;background:var(--canvas);color:var(--soft)}
+.still{display:none}
+@media (max-width:720px),(orientation:portrait) and (max-width:1024px),(orientation:portrait) and (pointer:coarse),(orientation:landscape) and (pointer:coarse) and (max-height:560px),(prefers-reduced-motion:reduce){
+#accueil{height:auto}.stage{display:none}
+.still{display:block;position:relative;min-height:100svh;background:linear-gradient(rgba(8,13,18,.72),rgba(8,13,18,.1) 58%,rgba(8,13,18,.5)),url(assets/atlas.jpg) 27% 50%/cover;padding:96px var(--g) 60px;text-shadow:var(--tsh)}
+.still h1{font-size:clamp(50px,14.5vw,104px)}.still p{font-size:19px;font-weight:500;max-width:30ch;margin:16px 0 24px}.still .btn{text-shadow:none}}
+@media(max-height:560px){.cue,.ring{display:none}}
+</style>
+<section id="accueil">
+<div class="still"><h1><span class="fr">Production de cinéma à Casablanca</span><span class="en">Film production in Casablanca</span></h1>
+<p><span class="fr">Nous filmons ceux que l'on regarde peu.</span><span class="en">We film people who are seldom looked at.</span></p>
+<a class="btn" href="#contact"><span class="fr">Parler d'un projet</span><span class="en">Talk about a project</span></a><span class="tag"><span class="fr">Image créée par IA</span><span class="en">AI-made image</span></span></div>
+<div class="stage" id="stage"><div class="poster"></div><video id="hero" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video><div class="scrim"></div>
+<div class="band up rise" data-a="0" data-b=".17"><h1 class="hd"><span class="fr" data-t>Production de cinéma à Casablanca</span><span class="en" data-t>Film production in Casablanca</span></h1><p><span class="fr">Depuis 2013, JE FILMS raconte le Maroc au plus près des gens.</span><span class="en">Since 2013, JE FILMS has told Morocco up close, through its people.</span></p></div>
+<div class="band up fall" data-a=".2" data-b=".37"><div class="hd"><span class="fr" data-t>La neige ferme la route</span><span class="en" data-t>Snow closes the road</span></div><p><span class="fr">«&nbsp;Au pays des merveilles&nbsp;». Une femme riche, un village coupé du monde.</span><span class="en">“In Wonderland”. A wealthy woman, a village cut off from the world.</span></p></div>
+<div class="band up near" data-a=".4" data-b=".55" style="--a:.62"><div class="hd"><span class="fr" data-t>Il faut avancer quand même</span><span class="en" data-t>You keep going anyway</span></div></div>
+<div class="band near" data-a=".64" data-b=".79" style="--a:.74"><div class="hd"><span class="fr" data-t>En ville, trois fenêtres veillent</span><span class="en" data-t>In the city, three windows stay lit</span></div><p><span class="fr">«&nbsp;Triple&nbsp;A&nbsp;». Trois histoires d'amour, à la marge.</span><span class="en">“Triple A”. Three love stories, at the edges.</span></p></div>
+<div class="band rise end" data-a=".83" data-b="1" style="--a:.8"><div class="hd"><span class="fr" data-t>Nous filmons ceux que l'on regarde peu</span><span class="en" data-t>We film people who are seldom looked at</span></div><a class="btn" href="#contact"><span class="fr">Parler d'un projet</span><span class="en">Talk about a project</span></a></div>
+<div class="cue"><span class="fr">Faites défiler</span><span class="en">Scroll</span></div>
+<svg class="ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="126"/></svg>
+</div>
+</section>
+
+<style>
+.go{transform:translateY(38px);transition:transform 1s var(--e)}.go.on,.still ~ .go{transform:none}
+#bilan{background:var(--canvas);padding:clamp(80px,12vw,180px) var(--g);position:relative}
+#bilan p{font:400 clamp(38px,5.6vw,88px)/1 "Bebas Neue",Impact,sans-serif;max-width:19em;text-wrap:balance}
+#bilan small{display:block;font:400 16px/1.5 Barlow,Arial,sans-serif;color:var(--soft);margin-top:26px;max-width:60ch}
+</style>
+<section id="bilan"><div class="in go"><p><span class="fr">Deux longs métrages. <span style="white-space:nowrap">Vingt-deux</span> prix et mentions. N°&nbsp;1 au box-office du premier semestre 2017. N°&nbsp;1 des films soutenus par le Fonds d'aide en 2024.</span><span class="en">Two features. Twenty-two prizes and mentions. No.&nbsp;1 at the Moroccan box office in the first half of 2017. No.&nbsp;1 among films backed by the national film fund in 2024.</span></p>
+<small><span class="fr">«&nbsp;Au pays des merveilles&nbsp;» : 94 026 entrées en 2017. «&nbsp;Triple&nbsp;A&nbsp;» : 138 891 entrées en 2024 et 2025, troisième film de l'année 2024 toutes nationalités confondues. Bilans du Centre cinématographique marocain.</span><span class="en">“In Wonderland”: 94,026 admissions in 2017. “Triple A”: 138,891 admissions in 2024 and 2025, third film of 2024 across all nationalities. Figures from the Moroccan Cinematographic Centre.</span></small></div></section>
+
+<style>
+.roll{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,6vw,96px);padding-top:clamp(48px,6vw,88px)}
+.roll h3{font-size:34px;text-align:center;margin-bottom:20px}
+dl{margin:0}dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:7px 0}
+dt{text-align:right;opacity:.82}dd{margin:0;font-weight:600}dd span.l{display:block}
+#merveilles{background:var(--snow);color:var(--ink);padding:clamp(64px,8vw,120px) var(--g) clamp(64px,9vw,130px)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
+.aff{width:100%;height:auto}.ar{font:600 clamp(26px,2.6vw,40px)/1.3 "Geeza Pro","Segoe UI","Noto Naskh Arabic",Tahoma,sans-serif;margin:6px 0 22px}
+#merveilles h2{font-size:clamp(54px,6.6vw,104px)}
+.shot{margin:32px 0 0;max-width:640px}.shot img{display:block;width:100%;height:auto}
+.lead{font-size:clamp(20px,1.8vw,25px);line-height:1.42;font-weight:500}.y{margin-top:16px}
+.pad{padding-inline:var(--g)}
+@media(max-width:860px){.roll,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div id="films"></div>
+<section id="triple-a"><img class="scope" src="assets/triple-a-scene.jpg" width="2048" height="858" loading="lazy" alt="Scène du film : une femme et un homme assis dans une voiture bleue">
+<div class="pad"><div class="in"><div class="two"><div><h2 class="go">Triple A</h2><p class="ar" lang="ar" dir="rtl" style="text-align:left">على الهامش</p>
+<p class="lead"><span class="fr">Trois histoires d'amour que rien ne relie, jusqu'au jour où elles se croisent. Un drame traversé d'humour noir, tourné pendant le confinement.</span><span class="en">Three love stories with nothing in common, until the day they cross. A drama shot through with black humour, filmed during lockdown.</span></p>
+<p class="y"><span class="fr">Long métrage de fiction, 2023. 1&nbsp;h&nbsp;59. En salles au Maroc le 11&nbsp;septembre 2024.</span><span class="en">Feature film, 2023. 119&nbsp;minutes. Released in Morocco on 11 September 2024.</span></p>
+<div class="act"><a class="btn " href="https://youtu.be/X2Bfb-a1uMc" target="_blank" rel="noopener"><span class="fr">Voir la bande-annonce</span><span class="en">Watch the trailer</span></a></div></div>
+<div class="side"><div class="post" id="house"><img class="aff" src="assets/triple-a-affiche-2.jpg" width="1243" height="1757" loading="lazy" alt="Affiche du film Triple A"><div class="off" data-i="0" style="left:18.7%;top:14.0%;width:21.1%;height:26.1%"></div><div class="off" data-i="1" style="left:40.35%;top:14.0%;width:21.1%;height:26.1%"></div><div class="off" data-i="2" style="left:62.1%;top:14.0%;width:21.1%;height:26.1%"></div><div class="off" data-i="3" style="left:18.7%;top:40.55%;width:21.1%;height:28.5%"></div><div class="off" data-i="4" style="left:40.35%;top:40.55%;width:21.1%;height:28.5%"></div><div class="off" data-i="5" style="left:62.1%;top:40.55%;width:21.1%;height:28.5%"></div></div><button id="hold" type="button"><i></i><b><span class="fr">Maintenez pour allumer l'affiche</span><span class="en">Hold to light the poster</span></b></button></div></div>
+<div class="stills"><img src="assets/triple-a-couple.jpg" width="1481" height="1210" loading="lazy" alt="Scène du film : un couple enlacé, la nuit"><img src="assets/triple-a-moto.jpg" width="1180" height="476" loading="lazy" alt="Scène du film : un couple à moto, elle les bras ouverts, sous les lampadaires"><img src="assets/triple-a-chambre.jpg" width="1176" height="474" loading="lazy" alt="Scène du film : une femme en robe rouge dans une chambre à la lumière verte"></div>
+<blockquote class="say"><p><span class="fr">«&nbsp;Un film choral pour une tragédie urbaine et moderne&nbsp;»</span><span class="en">“An ensemble film for a modern, urban tragedy”</span></p><cite>Mohammed Bakrim, <span class="fr">critique de cinéma</span><span class="en">film critic</span></cite></blockquote>
+<div class="roll"><div><h3><span class="fr">Générique</span><span class="en">Credits</span></h3><dl id="c2"></dl></div><div><h3><span class="fr">Prix</span><span class="en">Awards</span></h3><dl id="p2"></dl></div></div>
+<p class="sel"><span class="fr">Nommé au meilleur film étranger à Abuja (2023). Également sélectionné à Marrakech (Panorama du cinéma marocain, 2023), Salerne, Lagos et Marbella (2023), Avignon, Alexandrie, au Liban et au Festival du cinéma d'auteur de Rabat (2024), puis à Vues d'Afrique, Montréal (2025).</span><span class="en">Nominated for best foreign film in Abuja (2023). Also selected in Marrakech (Moroccan Panorama, 2023), Salerno, Lagos and Marbella (2023), Avignon, Alexandria, Lebanon and the Rabat Auteur Film Festival (2024), then at Vues d'Afrique, Montreal (2025).</span></p></div></div></section>
+
+<style>
+#triple-a{background:#1c0d0f;padding-bottom:clamp(64px,9vw,130px)}
+.scope{display:block;width:100%;height:auto;max-height:88vh;object-fit:cover;object-position:50% 62%}
+#triple-a .pad{padding-top:clamp(48px,6vw,96px)}
+.side{display:flex;flex-direction:column;align-items:center;gap:20px}
+.post{position:relative;max-width:min(440px,56vh);min-width:260px;width:100%;margin:auto}
+@media(max-width:860px){#triple-a .side{order:-1}#triple-a .post{max-width:300px}}
+.off{position:absolute;background:#120506;opacity:calc(.8*(1 - var(--l,0)))}
+.act{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:26px}
+#hold{position:relative;border:0;font:600 18px Barlow,Arial,sans-serif;min-height:56px;padding:0 26px;background:#4a2a2c;color:var(--text);cursor:pointer;overflow:hidden;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#hold i{position:absolute;inset:0;background:var(--lamp);transform:scaleX(var(--h,0));transform-origin:0 0}#hold b{position:relative;font-weight:600;mix-blend-mode:normal}#hold.lit{color:var(--ink)}
+#triple-a h2{font-size:clamp(84px,11vw,176px)}
+.stills{margin-top:clamp(44px,6vw,88px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:14px}.stills img{width:100%;height:100%;object-fit:cover}.stills img:first-child{grid-row:1/3;aspect-ratio:1.224}@media(max-width:640px){.stills{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.stills img{height:auto}.stills img:first-child{grid-row:auto}}
+.say{margin:clamp(44px,6vw,88px) auto clamp(8px,2vw,24px);text-align:center;max-width:900px}.say p{font:400 clamp(38px,4.6vw,70px)/1.02 "Bebas Neue",Impact,sans-serif;text-wrap:balance}.say cite{display:block;margin-top:14px;font-style:normal;color:var(--soft)}
+#c2 small{font-size:1em;font-weight:400;color:var(--soft)}
+.sel{margin:clamp(36px,5vw,64px) auto 0;text-align:center;max-width:66ch;color:var(--soft)}
+</style>
+<section id="merveilles"><div class="in two"><img class="aff" src="assets/merveilles-affiche-3.jpg" width="1175" height="1339" loading="lazy" alt="Affiche du film Au pays des merveilles">
+<div><h2 class="go"><span class="fr">Au pays des merveilles</span><span class="en">In Wonderland</span></h2><p class="ar" lang="ar" dir="rtl" style="text-align:left">في بلاد العجائب</p>
+<p class="lead"><span class="fr">Leïla, grande bourgeoise de Casablanca, monte dans l'Atlas chercher la dépouille de son mari. La neige l'y retient. Il lui faut vivre chez ceux qu'elle ne regardait pas.</span><span class="en">Leïla, a wealthy woman from Casablanca, travels into the Atlas to bring back her husband's body. Snow keeps her there. She must live among people she had never looked at.</span></p>
+<p class="y"><span class="fr">Long métrage de fiction, 2016. En salles au Maroc le 15 mars 2017.</span><span class="en">Au pays des merveilles. Feature film, 2016. Released in Morocco on 15 March 2017.</span></p>
+<div class="act"><a class="btn ink" href="https://youtu.be/L2sTkDNz47k" target="_blank" rel="noopener"><span class="fr">Voir la bande-annonce</span><span class="en">Watch the trailer</span></a></div>
+<figure class="shot"><img src="assets/merveilles-agneau.jpg" width="687" height="459" loading="lazy" alt="Scène du film : un homme tient un agneau au milieu de villageoises"></figure></div></div>
+<div class="in roll"><div><h3><span class="fr">Générique</span><span class="en">Credits</span></h3><dl id="c1"></dl></div><div><h3><span class="fr">Prix</span><span class="en">Awards</span></h3><dl id="p1"></dl></div></div></section>
+
+<style>
+#societe{padding:clamp(80px,11vw,170px) var(--g)}
+#societe .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,110px)}
+#societe h2{font-size:clamp(46px,5.6vw,86px)}#societe .txt{margin-top:22px;color:var(--soft);font-size:19px;max-width:40ch}
+.duo{margin-top:clamp(36px,4vw,60px);padding:0;display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:clamp(18px,2.4vw,34px);align-items:start}.duo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 18%}.stagep{margin:0}.stagep img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%}
+@media(max-width:520px){.duo{grid-template-columns:minmax(0,1fr)}.duo img{max-width:280px}}
+.who{padding-bottom:clamp(36px,4vw,56px)}.who h3{font-size:clamp(46px,5vw,76px)}.who .r{font-weight:600;color:var(--lamp);margin:4px 0 12px}.who p{max-width:58ch}
+#contact{background:linear-gradient(#aecd0a,#8fb807);color:var(--ink);padding:clamp(72px,10vw,150px) var(--g) 28px}
+#contact h2{font-size:clamp(60px,12vw,190px)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:clamp(20px,3vw,40px)}.mail a{font-size:clamp(24px,3.4vw,50px);font-weight:600;line-height:1.15}.mail a:hover{text-decoration-thickness:4px}
+#copy{font:600 17px Barlow,Arial,sans-serif;min-height:48px;padding:0 20px;background:var(--ink);color:var(--text);border:0;cursor:pointer}#copy:hover{background:#2a3741}
+#contact .c{display:flex;flex-wrap:wrap;gap:28px clamp(36px,7vw,110px);margin-top:clamp(28px,4vw,56px);font-size:20px;font-weight:500}
+#contact strong{display:block;font-weight:600}address{font-style:normal}#contact :focus-visible{outline-color:var(--ink)}
+#contact .c a{display:inline-flex;min-height:44px;align-items:center;margin-right:18px}#contact .c a:hover{text-decoration-thickness:3px}
+footer{background:#8fb807;color:var(--ink);padding:28px var(--g) 26px;font-size:14px}
+@media(max-width:860px){#societe .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="societe"><div class="in"><div><h2 class="go"><span class="fr">Écrire, tourner, accompagner</span><span class="en">Write, shoot, see it through</span></h2>
+<p class="txt"><span class="fr">JE FILMS prend le temps de l'écriture et accompagne ses films jusqu'aux salles et aux festivals.</span><span class="en">JE FILMS takes its time over the writing and stays with its films through to cinemas and festivals.</span></p>
+<div class="who duo"><img src="assets/jihane-tournage.jpg" width="718" height="1280" loading="lazy" alt="Jihane El Bahhar, casque audio autour du cou"><div><h3>Jihane El Bahhar</h3><p class="r"><span class="fr">Réalisatrice, scénariste, gérante</span><span class="en">Director, screenwriter, managing director</span></p>
+<p><span class="fr">Née à Casablanca, elle écrit pour la télévision dès 2001 et se forme au cinéma à Ouarzazate. Son premier court métrage, «&nbsp;Shift-up&nbsp;», est primé meilleur court à Tanger et à Beyrouth en 2007. «&nbsp;L'Âme perdue&nbsp;» reçoit à Tanger, en 2009, le prix de la critique et celui du scénario.</span><span class="en">Born in Casablanca, she began writing for television in 2001 and trained in film in Ouarzazate. Her first short, “Shift-up”, was named best short in Tangier and Beirut in 2007. “L'Âme perdue” won the critics' and screenplay prizes in Tangier in 2009.</span></p><p style="margin-top:14px"><span class="fr">«&nbsp;Au pays des merveilles&nbsp;» et «&nbsp;Triple&nbsp;A&nbsp;» sont ses deux premiers longs métrages.</span><span class="en">“In Wonderland” and “Triple A” are her first two features.</span></p></div></div></div><figure class="stagep"><img src="assets/jihane-scene.jpg" width="1067" height="1600" loading="lazy" alt="Jihane El Bahhar présente Triple A sur scène, au micro"></figure></div></section>
+
+<section id="contact"><div class="in"><h2><span class="fr">Parlons d'un film</span><span class="en">Let's talk about a film</span></h2>
+<div class="mail"><a href="mailto:jefilmsproduction@gmail.com">jefilmsproduction<wbr>@gmail.com</a><button id="copy" type="button"><span class="fr">Copier l'adresse</span><span class="en">Copy address</span></button></div>
+<div class="c"><address><strong>JE FILMS SARL AU</strong>Résidence Rayan, n°&nbsp;102<br>17, boulevard Bourgogne, <span class="fr">5e étage</span><span class="en">5th floor</span><br>20040 Casablanca, <span class="fr">Maroc</span><span class="en">Morocco</span></address>
+<div><strong><span class="fr">Suivre JE FILMS</span><span class="en">Follow JE FILMS</span></strong><a href="https://www.instagram.com/jefilms.officiel/">Instagram</a><a href="https://www.youtube.com/@JEFILMS-xr7zy">YouTube</a><a href="https://www.facebook.com/p/Je-films-61565443045854/">Facebook</a></div>
+<div><strong>Jihane El Bahhar</strong><a href="https://www.instagram.com/jihaneelbahhar_pro">Instagram</a><a href="https://www.facebook.com/jihane.bahhar">Facebook</a></div></div></div></section>
+</main>
+<footer><div class="in"><span class="fr">© 2026 JE FILMS. Le film d'ouverture est créé par IA. Affiches et photos&nbsp;: JE FILMS.</span><span class="en">© 2026 JE FILMS. The opening film is made with AI. Posters and photos: JE FILMS.</span></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)],L=(f,e)=>`<span class="fr">${f}</span><span class="en">${e}</span>`,cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+/* génériques et prix */
+const row=([a,b])=>`<div><dt>${a}</dt><dd>${[].concat(b).map(x=>`<span class="l">${x}</span>`).join('')}</dd></div>`;
+const R={re:L('Réalisation','Director'),sc:L('Scénario','Screenplay'),pr:L('Production','Producer'),im:L('Image','Cinematography'),mo:L('Montage','Editing'),mu:L('Musique','Music'),so:L('Son et musique','Sound and music'),de:L('Décors','Production design'),av:L('Avec','Cast'),co:L('Coproduction','Co-producer'),sn:L('Son','Sound'),vf:'VFX',pa:L('Partenaires','Partners'),ie:L('Image et étalonnage','Cinematography and grading'),di:L('Distribution','Distribution'),su:L('Avec le soutien du','With the support of')},CCM=L('Centre cinématographique marocain','Moroccan Cinema Centre (CCM)');
+const cred=(i,a)=>$(i).innerHTML=a.map(([k,v])=>row([R[k],v])).join('');
+cred('c1',[['re','Jihane El Bahhar'],['sc',['Jihane El Bahhar','Rachid Hamman','Jamal El Khanoussi']],['pr','JE FILMS'],['co',['Disconnected','SNRT']],['av',['Majdouline Idrissi','Aziz Dadas','Fadoua Taleb','Malek Akhmiss','Houda Sedki']],['im','Xavier Castro'],['mo','Salma Loukhmas'],['sn','Mohamed Timoumes'],['mu','Adil Aissa'],['di','Concept Mena'],['su',CCM]]);
+const ro=(n,f,e=f)=>`${n} <small>${f===e?f:L(f,e)}</small>`;
+cred('c2',[['re','Jihane El Bahhar'],['sc',['Jihane El Bahhar','Nadia Kamali Marouazi','Jamal El Khanoussi']],['pr','JE FILMS'],['pa',['SNRT','Disconnected']],['av',[ro('Majdouline Idrissi','Souad'),ro('Aziz Dadas','Azzouz'),ro('Khalil Oubaaqa','Yassir'),ro('Hind Benjbara','Yassmine'),ro('Fatima Zahra Benacer','Naïma','Naima'),ro('Abdellatif Chaouki','Ahmed'),ro('Seddik Mekkouar','Thami'),ro('Inas Rachiq',"L'enfant",'The child'),ro('Asmaa Benzakour','Malika'),ro('Youssri Marrakchi','Le journaliste','The journalist'),ro('Abderrahim Samadi',"Le père d'Azzouz","Azzouz's father"),ro('Kalthoum Aouinati','Fatima'),ro('Fatima Zahra Benbrahim','Najat')]],['ie','Xavier Castro'],['mo','Mohammed El Asri'],['de','Ahmed Nachat'],['so','Hicham Amedras'],['vf',['Medjiz','Rotomaker','Atelier AAA']],['su',CCM]]);
+const act=L('Meilleur rôle masculin, ','Best Actor, '),acf=L('Meilleur rôle féminin, ','Best Actress, '),scn=L('Meilleur scénario','Best Screenplay'),jur=L('Prix du jury','Jury Prize');
+$('p1').innerHTML=[[L('Cinéma sans frontières, Saïdia, 2017','Cinema Without Borders, Saïdia, 2017'),[L('Meilleure réalisation','Best Director'),jur,act+'Aziz Dadas',acf+'Fadoua Taleb']],['Ciné-Plage, Harhoura, 2017',[scn,acf+'Houda Sedki']],['Figueira Film Art, Portugal, 2018',[scn,act+'Aziz Dadas']],['Gulf of Naples Independent Film Festival, 2018',scn]].map(row).join('');
+$('p2').innerHTML=[['Soho International Film Festival, New York, 2023',L('Meilleur film étranger','Best World Showcase Feature Film')],['SMR13 International Independent Film Festival, 2023',L('Meilleure photographie, ','Best Cinematography, ')+'Xavier Castro'],[L('Film de femmes, Salé, 2024','Women’s Film Festival, Salé, 2024'),[L("Prix de l'Autre Rive",'Autre Rive Prize'),act+'Khalil Oubaaqa']],[L('Festival national du film, Tanger, 2024','National Film Festival, Tangier, 2024'),[scn,act+'Khalil Oubaaqa',L('Deuxième meilleur rôle féminin, ','Second Best Actress, ')+'Majdouline Idrissi',L('Mention spéciale de la critique','Critics’ Special Mention')]],[L('Festival du film de Bruxelles, édition de Dakar, 2024','Brussels Film Festival, Dakar edition, 2024'),[scn,act+'Aziz Dadas']],['Atlanteans International Film Festival, '+L('Majorque','Majorca')+', 2023',L('Meilleur long métrage','Best Feature Film')],['Gulf of Naples Independent Film Festival, 2024',jur],[L('Festival du film maghrébin, Haarlem, 2024','Maghreb Film Festival, Haarlem, 2024'),L('Prix du public','Audience Award')]].map(row).join('');
+
+/* titres découpés en mots */
+let sd=11;const rnd=()=>(sd=(sd*1664525+1013904223)>>>0)/4294967296;
+all('[data-t]').forEach(e=>{const t=e.textContent,w=t.split(' ');e.innerHTML=`<span class="sr">${t}</span><span aria-hidden="true">${w.map((x,i)=>`<span class="w" style="--th:${(i/w.length*.5).toFixed(2)};--jx:${Math.round(rnd()*40-20)}px;--jr:${Math.round(rnd()*14-7)}deg">${x}</span>`).join(' ')}</span>`});
+
+/* film d'ouverture piloté par le défilement */
+const hero=$('accueil'),stage=$('stage'),video=$('hero'),ring=stage.querySelector('.ring'),cue=stage.querySelector('.cue'),SRC='assets/hero-scrub.mp4',BYTES=8443242,END=.93;
+const bands=all('.band').map(el=>({el,a:+el.dataset.a,b:+el.dataset.b,op:-1,k:-1}));
+const prog=()=>cl(-hero.getBoundingClientRect().top/Math.max(1,hero.offsetHeight-innerHeight));
+const ss=(p,a,b)=>{const t=cl((p-a)/(b-a));return t*t*(3-2*t)};
+let target=0,shown=0,raf=null,last=0,busy=false,pend=null,seen=true,on=false,loadK=0,init=false;
+const seek=t=>{if(!video.duration)return;if(busy){pend=t;return}if(Math.abs(video.currentTime-t)<.004)return;busy=true;video.currentTime=t};
+video.addEventListener('seeked',()=>{busy=false;if(pend!==null){const t=pend;pend=null;seek(t)}});
+video.addEventListener('error',()=>{busy=false;pend=null;if(video.src)fail()});
+const at=p=>Math.min(video.duration-.05,cl(p/END)*video.duration);
+const paint=p=>{bands.forEach((q,i)=>{const f=Math.min(.02,(q.b-q.a)/3),o=(i?ss(p,q.a,q.a+f):1)*(i<bands.length-1?1-ss(p,q.b-f,q.b):1);let k=cl((p-q.a)/.045);if(!i)k=Math.max(k,loadK);
+ if(Math.abs(o-q.op)>.004||(o!==q.op&&(o===0||o===1))){q.op=o;q.el.style.opacity=o;q.el.style.visibility=o?'visible':'hidden'}
+ if(Math.abs(k-q.k)>.008||(k!==q.k&&(k===0||k===1))){q.k=k;q.el.style.setProperty('--k',k.toFixed(3))}});
+ const c=p<.02?1:0;if(cue.o!==c){cue.o=c;cue.style.opacity=c}};
+const tick=n=>{const dt=Math.min(100,n-(last||n));last=n;shown+=(target-shown)*(1-Math.pow(.84,dt/16.667));if(Math.abs(target-shown)<.0005){shown=target;raf=null;last=0}else raf=requestAnimationFrame(tick);seek(at(shown));paint(shown)};
+const onS=()=>{target=prog();if(raf===null&&seen)raf=requestAnimationFrame(tick)};
+const fail=()=>stage.classList.add('video-failed');
+const load=async()=>{const ac=new AbortController();let wd=setTimeout(()=>ac.abort(),20000);
+ const r=await fetch(SRC,{priority:'low',signal:ac.signal});if(!r.ok)throw 0;const tot=+r.headers.get('Content-Length')||BYTES,rd=r.body.getReader(),ch=[];let got=0,lr=0;
+ for(;;){const{done,value}=await rd.read();if(done)break;clearTimeout(wd);wd=setTimeout(()=>ac.abort(),20000);ch.push(value);got+=value.length;const n=performance.now();if(n-lr>100){lr=n;ring.style.setProperty('--ld',Math.round(126*(1-cl(got/tot))))}}
+ clearTimeout(wd);ring.style.setProperty('--ld',0);video.src=URL.createObjectURL(new Blob(ch,{type:'video/mp4'}));video.load();
+ video.addEventListener('loadeddata',()=>{seek(Math.max(.01,at(prog())));stage.classList.add('video-ready')},{once:true})};
+const once=()=>{if(init)return;init=true;stage.querySelector('.poster').style.backgroundImage="url('assets/hero-poster.jpg')";let st=false;const go=()=>{if(!st){st=true;load().catch(fail)}};const im=new Image();im.onload=im.onerror=go;im.src='assets/hero-poster.jpg';setTimeout(go,4000);
+ const t0=performance.now(),ease=n=>{loadK=cl((n-t0)/1300);loadK=1-(1-loadK)**3;paint(shown);if(loadK<1)requestAnimationFrame(ease)};requestAnimationFrame(ease)};
+const GATES=['(max-width:720px)','(orientation:portrait) and (max-width:1024px)','(orientation:portrait) and (pointer:coarse)','(orientation:landscape) and (pointer:coarse) and (max-height:560px)','(prefers-reduced-motion:reduce)'].map(q=>matchMedia(q));
+const mode=()=>{const still=GATES.some(m=>m.matches);if(still&&on){on=false;removeEventListener('scroll',onS);if(raf!==null){cancelAnimationFrame(raf);raf=null}}else if(!still&&!on){on=true;once();bands.forEach(b=>{b.op=b.k=-1});addEventListener('scroll',onS,{passive:true});shown=target=prog();paint(shown);seek(at(shown))}};
+GATES.forEach(m=>m.addEventListener('change',mode));mode();
+const seenIO=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen&&on)onS()});seenIO.observe(hero);
+
+/* page sous le film */
+const calm=GATES[4],top=$('top');
+const goIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');goIO.unobserve(e.target)}}),{rootMargin:'0px 0px -8%'});all('.go').forEach(e=>goIO.observe(e));
+let pr=0;const page=()=>{pr=0;top.classList.toggle('solid',$('bilan').getBoundingClientRect().top<70);};
+const kick=()=>{if(!pr)pr=requestAnimationFrame(page)};addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>{kick();if(on)onS()});calm.addEventListener('change',()=>{kick();if(calm.matches)set3(1)});page();
+
+/* maintenir pour allumer */
+const hb=$('hold'),lab=hb.querySelector('b'),lights=all('[data-i]',$('house'));let v=0,down=false,hr=null,ht=0,done=false;
+const set3=x=>{v=x;hb.style.setProperty('--h',x);hb.classList.toggle('lit',x>.5);lights.forEach(e=>{e.style.setProperty('--l',cl(x*6-e.dataset.i).toFixed(3))});if(x>=1&&!done){done=true;lab.innerHTML=L('L’affiche est allumée','The poster is lit')}};
+const step=n=>{const d=Math.min(60,n-(ht||n));ht=n;set3(cl(v+(down?d/2200:-d/1400)));if(done||(!down&&v===0)){hr=null;ht=0}else hr=requestAnimationFrame(step)};
+const press=d=>{if(done)return;if(calm.matches){if(d)set3(1);return}down=d;if(!hr)hr=requestAnimationFrame(step)};
+hb.addEventListener('pointerdown',e=>{hb.setPointerCapture(e.pointerId);press(true)});['pointerup','pointercancel','lostpointercapture','blur'].forEach(t=>hb.addEventListener(t,()=>press(false)));
+hb.addEventListener('keydown',e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();if(!e.repeat)press(true)}});hb.addEventListener('keyup',()=>press(false));hb.addEventListener('contextmenu',e=>e.preventDefault());hb.addEventListener('click',e=>{if(e.detail===0&&!done)set3(1)});
+set3(calm.matches?1:0);
+
+/* courriel */
+const cp=$('copy'),cpT=cp.innerHTML;let ct=0;cp.onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText('jefilmsproduction@gmail.com')}catch{ok=false}cp.innerHTML=ok?L('Adresse copiée','Address copied'):L('Sélectionnez l’adresse à gauche','Select the address on the left');clearTimeout(ct);ct=setTimeout(()=>cp.innerHTML=cpT,2500)};
+
+/* langue */
+const lb=$('lang'),set=l=>{document.documentElement.lang=l;lb.textContent=l=='fr'?'EN':'FR';lb.setAttribute('aria-label',l=='fr'?'Switch to English':'Passer en français');try{localStorage.setItem('jef-lang',l)}catch{}};
+lb.onclick=()=>set(document.documentElement.lang=='fr'?'en':'fr');try{if(localStorage.getItem('jef-lang')=='en')set('en')}catch{}
+}</script><style>#ba{width:min(1100px,94vw);max-width:none;padding:0;border:0;background:#000;color:var(--text)}#ba::backdrop{background:rgba(4,7,10,.88)}#ba iframe{display:block;width:100%;aspect-ratio:16/9;border:0}#ba div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 16px;background:var(--canvas)}#ba button{font:600 17px Barlow,Arial,sans-serif;min-height:44px;padding:0 20px;border:0;background:var(--lime);color:var(--ink);cursor:pointer}</style>
+<dialog id="ba" aria-label="Bande-annonce"><iframe title="Bande-annonce" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div><a target="_blank" rel="noopener"><span class="fr">Ouvrir sur YouTube</span><span class="en">Open on YouTube</span></a><button type="button" autofocus><span class="fr">Fermer</span><span class="en">Close</span></button></div></dialog>
+<script>{const d=document.getElementById('ba'),f=d.querySelector('iframe');document.querySelectorAll('a[href^="https://youtu.be/"]').forEach(a=>a.addEventListener('click',e=>{if(!d.showModal||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();d.querySelector('a').href=a.href;f.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?autoplay=1&rel=0';d.showModal()}));d.addEventListener('close',()=>f.removeAttribute('src'));d.querySelector('button').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()})}</script></body></html>
