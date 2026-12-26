@@ -1,10 +1,9 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>JE FILMS</title>
-<meta name="claude:search" content="Site bilingue français et anglais d'une société de production de cinéma à Casablanca. Le défilement fait avancer un film : une camionnette descend de l'Atlas enneigé, disparaît dans le brouillard, puis trois fenêtres s'allument en ville. Dessous, deux longs métrages avec affiches et photos, génériques, prix, société et contact. Film production company website, cinematic scroll video.">
 <meta name="description" content="JE FILMS, société de production de cinéma à Casablanca depuis 2013. Longs métrages : Au pays des merveilles, Triple A.">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10171d">
-<!-- DEPLOY STEP : ajouter og:url et og:image avec l'adresse définitive (assets/hero-ending.jpg) -->
+<meta property="og:url" content="https://jefilms.ma/"><meta property="og:image" content="https://jefilms.ma/assets/hero-ending.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="JE FILMS"><meta property="og:description" content="Société de production de cinéma à Casablanca depuis 2013."><meta property="og:type" content="website">
 <link rel="icon" href="assets/logo.png">
 <style>
@@ -244,4 +243,6 @@ const cp=$('copy'),cpT=cp.innerHTML;let ct=0;cp.onclick=async()=>{let ok=true;tr
 /* langue */
 const lb=$('lang'),set=l=>{document.documentElement.lang=l;lb.textContent=l=='fr'?'EN':'FR';lb.setAttribute('aria-label',l=='fr'?'Switch to English':'Passer en français');try{localStorage.setItem('jef-lang',l)}catch{}};
 lb.onclick=()=>set(document.documentElement.lang=='fr'?'en':'fr');try{if(localStorage.getItem('jef-lang')=='en')set('en')}catch{}
-}</script></body></html>
+}</script><style>#ba{width:min(1100px,94vw);max-width:none;padding:0;border:0;background:#000;color:var(--text)}#ba::backdrop{background:rgba(4,7,10,.88)}#ba iframe{display:block;width:100%;aspect-ratio:16/9;border:0}#ba div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 16px;background:var(--canvas)}#ba button{font:600 17px Barlow,Arial,sans-serif;min-height:44px;padding:0 20px;border:0;background:var(--lime);color:var(--ink);cursor:pointer}</style>
+<dialog id="ba" aria-label="Bande-annonce"><iframe title="Bande-annonce" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div><a target="_blank" rel="noopener"><span class="fr">Ouvrir sur YouTube</span><span class="en">Open on YouTube</span></a><button type="button" autofocus><span class="fr">Fermer</span><span class="en">Close</span></button></div></dialog>
+<script>{const d=document.getElementById('ba'),f=d.querySelector('iframe');document.querySelectorAll('a[href^="https://youtu.be/"]').forEach(a=>a.addEventListener('click',e=>{if(!d.showModal||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();d.querySelector('a').href=a.href;f.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?autoplay=1&rel=0';d.showModal()}));d.addEventListener('close',()=>f.removeAttribute('src'));d.querySelector('button').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()})}</script></body></html>
