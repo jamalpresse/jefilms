@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>JE FILMS</title>
+<meta name="claude:search" content="Site bilingue français et anglais d'une société de production de cinéma à Casablanca. Le défilement fait avancer un film : une camionnette descend de l'Atlas enneigé, disparaît dans le brouillard, puis trois fenêtres s'allument en ville. Dessous, deux longs métrages avec affiches et photos, génériques, prix, société et contact. Film production company website, cinematic scroll video.">
 <meta name="description" content="JE FILMS, société de production de cinéma à Casablanca depuis 2013. Longs métrages : Au pays des merveilles, Triple A.">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10171d">
-<meta property="og:url" content="https://jamalpresse.github.io/jefilms/"><meta property="og:image" content="https://jamalpresse.github.io/jefilms/assets/hero-ending.jpg"><meta name="twitter:card" content="summary_large_image">
+<!-- DEPLOY STEP : ajouter og:url et og:image avec l'adresse définitive (assets/hero-ending.jpg) -->
 <meta property="og:title" content="JE FILMS"><meta property="og:description" content="Société de production de cinéma à Casablanca depuis 2013."><meta property="og:type" content="website">
 <link rel="icon" href="assets/logo.png">
 <style>
@@ -74,7 +75,7 @@ header.solid nav a{text-shadow:none}header nav a:hover{color:var(--lime)}
 <section id="accueil">
 <div class="still"><h1><span class="fr">Production de cinéma à Casablanca</span><span class="en">Film production in Casablanca</span></h1>
 <p><span class="fr">Nous filmons ceux que l'on regarde peu.</span><span class="en">We film people who are seldom looked at.</span></p>
-<a class="btn" href="#contact"><span class="fr">Parler d'un projet</span><span class="en">Talk about a project</span></a><span class="tag"><span class="fr">Image créée par IA</span><span class="en">AI-made image</span></span></div>
+<a class="btn" href="#contact"><span class="fr">Parler d'un projet</span><span class="en">Talk about a project</span></a></div>
 <div class="stage" id="stage"><div class="poster"></div><video id="hero" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video><div class="scrim"></div>
 <div class="band up rise" data-a="0" data-b=".17"><h1 class="hd"><span class="fr" data-t>Production de cinéma à Casablanca</span><span class="en" data-t>Film production in Casablanca</span></h1><p><span class="fr">Depuis 2013, JE FILMS raconte le Maroc au plus près des gens.</span><span class="en">Since 2013, JE FILMS has told Morocco up close, through its people.</span></p></div>
 <div class="band up fall" data-a=".2" data-b=".37"><div class="hd"><span class="fr" data-t>La neige ferme la route</span><span class="en" data-t>Snow closes the road</span></div><p><span class="fr">«&nbsp;Au pays des merveilles&nbsp;». Une femme riche, un village coupé du monde.</span><span class="en">“In Wonderland”. A wealthy woman, a village cut off from the world.</span></p></div>
@@ -194,7 +195,7 @@ let sd=11;const rnd=()=>(sd=(sd*1664525+1013904223)>>>0)/4294967296;
 all('[data-t]').forEach(e=>{const t=e.textContent,w=t.split(' ');e.innerHTML=`<span class="sr">${t}</span><span aria-hidden="true">${w.map((x,i)=>`<span class="w" style="--th:${(i/w.length*.5).toFixed(2)};--jx:${Math.round(rnd()*40-20)}px;--jr:${Math.round(rnd()*14-7)}deg">${x}</span>`).join(' ')}</span>`});
 
 /* film d'ouverture piloté par le défilement */
-const hero=$('accueil'),stage=$('stage'),video=$('hero'),ring=stage.querySelector('.ring'),cue=stage.querySelector('.cue'),SRC='assets/hero-scrub.mp4',BYTES=8443242,END=.93;
+const hero=$('accueil'),stage=$('stage'),video=$('hero'),ring=stage.querySelector('.ring'),cue=stage.querySelector('.cue'),SRC='assets/hero-scrub.mp4',BYTES=7884307,END=.93;
 const bands=all('.band').map(el=>({el,a:+el.dataset.a,b:+el.dataset.b,op:-1,k:-1}));
 const prog=()=>cl(-hero.getBoundingClientRect().top/Math.max(1,hero.offsetHeight-innerHeight));
 const ss=(p,a,b)=>{const t=cl((p-a)/(b-a));return t*t*(3-2*t)};
@@ -243,6 +244,4 @@ const cp=$('copy'),cpT=cp.innerHTML;let ct=0;cp.onclick=async()=>{let ok=true;tr
 /* langue */
 const lb=$('lang'),set=l=>{document.documentElement.lang=l;lb.textContent=l=='fr'?'EN':'FR';lb.setAttribute('aria-label',l=='fr'?'Switch to English':'Passer en français');try{localStorage.setItem('jef-lang',l)}catch{}};
 lb.onclick=()=>set(document.documentElement.lang=='fr'?'en':'fr');try{if(localStorage.getItem('jef-lang')=='en')set('en')}catch{}
-}</script><style>#ba{width:min(1100px,94vw);max-width:none;padding:0;border:0;background:#000;color:var(--text)}#ba::backdrop{background:rgba(4,7,10,.88)}#ba iframe{display:block;width:100%;aspect-ratio:16/9;border:0}#ba div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 16px;background:var(--canvas)}#ba button{font:600 17px Barlow,Arial,sans-serif;min-height:44px;padding:0 20px;border:0;background:var(--lime);color:var(--ink);cursor:pointer}</style>
-<dialog id="ba" aria-label="Bande-annonce"><iframe title="Bande-annonce" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div><a target="_blank" rel="noopener"><span class="fr">Ouvrir sur YouTube</span><span class="en">Open on YouTube</span></a><button type="button" autofocus><span class="fr">Fermer</span><span class="en">Close</span></button></div></dialog>
-<script>{const d=document.getElementById('ba'),f=d.querySelector('iframe');document.querySelectorAll('a[href^="https://youtu.be/"]').forEach(a=>a.addEventListener('click',e=>{if(!d.showModal||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();d.querySelector('a').href=a.href;f.src='https://www.youtube-nocookie.com/embed/'+a.pathname.slice(1)+'?autoplay=1&rel=0';d.showModal()}));d.addEventListener('close',()=>f.removeAttribute('src'));d.querySelector('button').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()})}</script></body></html>
+}</script></body></html>
