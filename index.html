@@ -3,7 +3,7 @@
 <title>JE FILMS</title>
 <meta name="description" content="JE FILMS, société de production de cinéma à Casablanca depuis 2013. Longs métrages : Au pays des merveilles, Triple A.">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10171d">
-<meta property="og:url" content="https://jefilms.ma/"><meta property="og:image" content="https://jefilms.ma/assets/hero-ending.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://jefilms.ma/"><meta property="og:image" content="https://jefilms.ma/assets/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="JE FILMS"><meta property="og:description" content="Société de production de cinéma à Casablanca depuis 2013."><meta property="og:type" content="website">
 <link rel="icon" href="assets/logo.png">
 <style>
@@ -65,7 +65,16 @@ header.solid nav a{text-shadow:none}header nav a:hover{color:var(--lime)}
 .cue{position:absolute;left:var(--g);bottom:30px;font-weight:500;text-shadow:var(--tsh);transition:opacity .5s}
 .tag{position:absolute;left:0;bottom:0;padding:5px 12px;font-size:13px;background:var(--canvas);color:var(--soft)}
 .still{display:none}
-@media (max-width:720px),(orientation:portrait) and (max-width:1024px),(orientation:portrait) and (pointer:coarse),(orientation:landscape) and (pointer:coarse) and (max-height:560px),(prefers-reduced-motion:reduce){
+.stage canvas{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s var(--e)}.video-ready canvas{opacity:1}
+@media (max-width:720px),(orientation:portrait) and (max-width:1024px),(orientation:portrait) and (pointer:coarse){
+#accueil{height:640vh}.stage{height:100vh;height:100lvh}.stage video{display:none}.stage canvas{display:block}
+.scrim{background:linear-gradient(rgba(8,13,18,.62),rgba(8,13,18,0) 24%)}
+.band,.band.end{width:100%;padding:92px var(--g) 0}.band.up{padding-top:92px}
+.band::before,.band.up::before{inset:0;background:linear-gradient(rgba(6,11,16,.78),rgba(6,11,16,.5) 34%,rgba(6,11,16,0) 58%)}
+.band:not(.up){justify-content:flex-end;padding:0 var(--g) calc(100vh - 100svh + 56px)}.band:not(.up)::before{background:linear-gradient(0deg,rgba(6,11,16,.9),rgba(6,11,16,.74) 34%,rgba(6,11,16,0) 62%)}
+.band .hd{font-size:clamp(46px,13.6vw,104px)}.band.end .hd{font-size:clamp(38px,11.4vw,96px)}.band.end{padding-bottom:calc(100vh - 100svh + 40px)!important}.band p{font-size:18px;margin-top:14px}
+.cue{bottom:calc(100vh - 100svh + 24px)}.ring{bottom:calc(100vh - 100svh + 16px)}}
+@media (orientation:landscape) and (pointer:coarse) and (max-height:560px),(prefers-reduced-motion:reduce){
 #accueil{height:auto}.stage{display:none}
 .still{display:block;position:relative;min-height:100svh;background:linear-gradient(rgba(8,13,18,.72),rgba(8,13,18,.1) 58%,rgba(8,13,18,.5)),url(assets/atlas.jpg) 27% 50%/cover;padding:96px var(--g) 60px;text-shadow:var(--tsh)}
 .still h1{font-size:clamp(50px,14.5vw,104px)}.still p{font-size:19px;font-weight:500;max-width:30ch;margin:16px 0 24px}.still .btn{text-shadow:none}}
@@ -75,11 +84,11 @@ header.solid nav a{text-shadow:none}header nav a:hover{color:var(--lime)}
 <div class="still"><h1><span class="fr">Production de cinéma à Casablanca</span><span class="en">Film production in Casablanca</span></h1>
 <p><span class="fr">Nous filmons ceux que l'on regarde peu.</span><span class="en">We film people who are seldom looked at.</span></p>
 <a class="btn" href="#contact"><span class="fr">Parler d'un projet</span><span class="en">Talk about a project</span></a></div>
-<div class="stage" id="stage"><div class="poster"></div><video id="hero" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video><div class="scrim"></div>
+<div class="stage" id="stage"><div class="poster"></div><video id="hero" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video><canvas id="heroM" width="548" height="972" aria-hidden="true"></canvas><div class="scrim"></div>
 <div class="band up rise" data-a="0" data-b=".17"><h1 class="hd"><span class="fr" data-t>Production de cinéma à Casablanca</span><span class="en" data-t>Film production in Casablanca</span></h1><p><span class="fr">Depuis 2013, JE FILMS raconte le Maroc au plus près des gens.</span><span class="en">Since 2013, JE FILMS has told Morocco up close, through its people.</span></p></div>
 <div class="band up fall" data-a=".2" data-b=".37"><div class="hd"><span class="fr" data-t>La neige ferme la route</span><span class="en" data-t>Snow closes the road</span></div><p><span class="fr">«&nbsp;Au pays des merveilles&nbsp;». Une femme riche, un village coupé du monde.</span><span class="en">“In Wonderland”. A wealthy woman, a village cut off from the world.</span></p></div>
 <div class="band up near" data-a=".4" data-b=".55" style="--a:.62"><div class="hd"><span class="fr" data-t>Il faut avancer quand même</span><span class="en" data-t>You keep going anyway</span></div></div>
-<div class="band near" data-a=".64" data-b=".79" style="--a:.74"><div class="hd"><span class="fr" data-t>En ville, trois fenêtres veillent</span><span class="en" data-t>In the city, three windows stay lit</span></div><p><span class="fr">«&nbsp;Triple&nbsp;A&nbsp;». Trois histoires d'amour, à la marge.</span><span class="en">“Triple A”. Three love stories, at the edges.</span></p></div>
+<div class="band near" data-a=".64" data-b=".79" style="--a:.74"><div class="hd"><span class="fr" data-t>En ville, trois fenêtres veillent</span><span class="en" data-t>In the city, three windows stay lit</span></div><p><span class="fr">«&nbsp;Triple&nbsp;A&nbsp;». Trois histoires d'amour, à&nbsp;la&nbsp;marge.</span><span class="en">“Triple A”. Three love stories, at the edges.</span></p></div>
 <div class="band rise end" data-a=".83" data-b="1" style="--a:.8"><div class="hd"><span class="fr" data-t>Nous filmons ceux que l'on regarde peu</span><span class="en" data-t>We film people who are seldom looked at</span></div><a class="btn" href="#contact"><span class="fr">Parler d'un projet</span><span class="en">Talk about a project</span></a></div>
 <div class="cue"><span class="fr">Faites défiler</span><span class="en">Scroll</span></div>
 <svg class="ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="126"/></svg>
@@ -150,7 +159,7 @@ dt{text-align:right;opacity:.82}dd{margin:0;font-weight:600}dd span.l{display:bl
 #societe{padding:clamp(80px,11vw,170px) var(--g)}
 #societe .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,110px)}
 #societe h2{font-size:clamp(46px,5.6vw,86px)}#societe .txt{margin-top:22px;color:var(--soft);font-size:19px;max-width:40ch}
-.duo{margin-top:clamp(36px,4vw,60px);padding:0;display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:clamp(18px,2.4vw,34px);align-items:start}.duo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 18%}.stagep{margin:0}.stagep img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%}
+.duo{margin-top:clamp(36px,4vw,60px);padding:0;display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:clamp(18px,2.4vw,34px);align-items:start}.duo img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 18%}.stagep{margin:0}.stagep img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 0}
 @media(max-width:520px){.duo{grid-template-columns:minmax(0,1fr)}.duo img{max-width:280px}}
 .who{padding-bottom:clamp(36px,4vw,56px)}.who h3{font-size:clamp(46px,5vw,76px)}.who .r{font-weight:600;color:var(--lamp);margin:4px 0 12px}.who p{max-width:58ch}
 #contact{background:linear-gradient(#aecd0a,#8fb807);color:var(--ink);padding:clamp(72px,10vw,150px) var(--g) 28px}
@@ -165,8 +174,8 @@ footer{background:#8fb807;color:var(--ink);padding:28px var(--g) 26px;font-size:
 </style>
 <section id="societe"><div class="in"><div><h2 class="go"><span class="fr">Écrire, tourner, accompagner</span><span class="en">Write, shoot, see it through</span></h2>
 <p class="txt"><span class="fr">JE FILMS prend le temps de l'écriture et accompagne ses films jusqu'aux salles et aux festivals.</span><span class="en">JE FILMS takes its time over the writing and stays with its films through to cinemas and festivals.</span></p>
-<div class="who duo"><img src="assets/jihane-tournage.jpg" width="718" height="1280" loading="lazy" alt="Jihane El Bahhar, casque audio autour du cou"><div><h3>Jihane El Bahhar</h3><p class="r"><span class="fr">Réalisatrice, scénariste, gérante</span><span class="en">Director, screenwriter, managing director</span></p>
-<p><span class="fr">Née à Casablanca, elle écrit pour la télévision dès 2001 et se forme au cinéma à Ouarzazate. Son premier court métrage, «&nbsp;Shift-up&nbsp;», est primé meilleur court à Tanger et à Beyrouth en 2007. «&nbsp;L'Âme perdue&nbsp;» reçoit à Tanger, en 2009, le prix de la critique et celui du scénario.</span><span class="en">Born in Casablanca, she began writing for television in 2001 and trained in film in Ouarzazate. Her first short, “Shift-up”, was named best short in Tangier and Beirut in 2007. “L'Âme perdue” won the critics' and screenplay prizes in Tangier in 2009.</span></p><p style="margin-top:14px"><span class="fr">«&nbsp;Au pays des merveilles&nbsp;» et «&nbsp;Triple&nbsp;A&nbsp;» sont ses deux premiers longs métrages.</span><span class="en">“In Wonderland” and “Triple A” are her first two features.</span></p></div></div></div><figure class="stagep"><img src="assets/jihane-scene.jpg" width="1067" height="1600" loading="lazy" alt="Jihane El Bahhar présente Triple A sur scène, au micro"></figure></div></section>
+<div class="who duo"><img src="assets/jihane-tournage.jpg" width="718" height="1280" loading="lazy" alt="Jihane El Bahhar, casque audio autour du cou"><div><h3>Jihane El Bahhar</h3><p class="r"><span class="fr">Réalisatrice, scénariste, productrice</span><span class="en">Director, screenwriter, producer</span></p>
+<p><span class="fr">Née à Casablanca, elle écrit pour la télévision dès 2001 et se forme au cinéma à Ouarzazate. Son premier court métrage, «&nbsp;Shift-up&nbsp;», est primé meilleur court à Tanger et à Beyrouth en 2007. «&nbsp;L'Âme perdue&nbsp;» reçoit à Tanger, en 2009, le prix de la critique et celui du scénario.</span><span class="en">Born in Casablanca, she began writing for television in 2001 and trained in film in Ouarzazate. Her first short, “Shift-up”, was named best short in Tangier and Beirut in 2007. “L'Âme perdue” won the critics' and screenplay prizes in Tangier in 2009.</span></p><p style="margin-top:14px"><span class="fr">«&nbsp;Au pays des merveilles&nbsp;» et «&nbsp;Triple&nbsp;A&nbsp;» sont ses deux premiers longs métrages.</span><span class="en">“In Wonderland” and “Triple A” are her first two features.</span></p></div></div></div><figure class="stagep"><img src="assets/jihane-portrait.jpg" width="683" height="1024" loading="lazy" alt="Portrait de Jihane El Bahhar, en robe bleue"></figure></div></section>
 
 <section id="contact"><div class="in"><h2><span class="fr">Parlons d'un film</span><span class="en">Let's talk about a film</span></h2>
 <div class="mail"><a href="mailto:jefilmsproduction@gmail.com">jefilmsproduction<wbr>@gmail.com</a><button id="copy" type="button"><span class="fr">Copier l'adresse</span><span class="en">Copy address</span></button></div>
@@ -196,29 +205,41 @@ all('[data-t]').forEach(e=>{const t=e.textContent,w=t.split(' ');e.innerHTML=`<s
 /* film d'ouverture piloté par le défilement */
 const hero=$('accueil'),stage=$('stage'),video=$('hero'),ring=stage.querySelector('.ring'),cue=stage.querySelector('.cue'),SRC='assets/hero-scrub.mp4',BYTES=7884307,END=.93;
 const bands=all('.band').map(el=>({el,a:+el.dataset.a,b:+el.dataset.b,op:-1,k:-1}));
-const prog=()=>cl(-hero.getBoundingClientRect().top/Math.max(1,hero.offsetHeight-innerHeight));
+const prog=()=>cl(-hero.getBoundingClientRect().top/Math.max(1,hero.offsetHeight-stage.offsetHeight));
 const ss=(p,a,b)=>{const t=cl((p-a)/(b-a));return t*t*(3-2*t)};
-let target=0,shown=0,raf=null,last=0,busy=false,pend=null,seen=true,on=false,loadK=0,init=false;
+let target=0,shown=0,raf=null,last=0,busy=false,pend=null,seen=true,on=false,loadK=0,init=0,kind=0;
 const seek=t=>{if(!video.duration)return;if(busy){pend=t;return}if(Math.abs(video.currentTime-t)<.004)return;busy=true;video.currentTime=t};
 video.addEventListener('seeked',()=>{busy=false;if(pend!==null){const t=pend;pend=null;seek(t)}});
 video.addEventListener('error',()=>{busy=false;pend=null;if(video.src)fail()});
+/* téléphone : suite d'images peintes sur un canvas, plus sûre que la recherche dans une vidéo */
+const cv=$('heroM'),cx=cv.getContext('2d',{alpha:false});let fr=[],fw=-1,fd=-1,fb=false;
+const near=i=>{for(let d=0;d<fr.length;d++){if(fr[i-d])return i-d;if(fr[i+d])return i+d}return -1};
+const pic=b=>self.createImageBitmap?createImageBitmap(b):new Promise((ok,ko)=>{const m=new Image(),u=URL.createObjectURL(b);m.onload=()=>{URL.revokeObjectURL(u);ok(m)};m.onerror=ko;m.src=u});
+const draw=async()=>{if(fb)return;fb=true;try{for(;;){const i=near(fw);if(i<0||i===fd)break;const m=await pic(fr[i]);cx.drawImage(m,0,0);if(m.close)m.close();fd=i;stage.classList.add('video-ready')}}catch{fail()}fb=false};
+const show=p=>{if(kind===2){if(fr.length){fw=Math.round(cl(p/END)*(fr.length-1));draw()}}else seek(at(p))};
+const loadM=async()=>{const r=await fetch('assets/hero-mobile.bin');if(!r.ok)throw 0;const rd=r.body.getReader();let buf=new Uint8Array(6e6),got=0,n=0,tab=null,off=0,j=0;
+ for(;;){const{done,value}=await rd.read();if(done)break;if(got+value.length>buf.length){const b=new Uint8Array((got+value.length)*1.5|0);b.set(buf);buf=b}buf.set(value,got);got+=value.length;
+  if(!tab&&got>4){const v=new DataView(buf.buffer);n=v.getUint32(0,true);off=4+8*n;if(got>=off){tab=[];for(let k=0;k<n;k++)tab.push([v.getUint32(4+8*k,true),v.getUint32(8+8*k,true)]);fr=new Array(n)}}
+  if(tab){while(j<n&&off+tab[j][1]<=got){fr[tab[j][0]]=new Blob([buf.slice(off,off+tab[j][1])],{type:'image/webp'});off+=tab[j][1];j++}ring.style.setProperty('--ld',Math.round(126*(1-cl(j*8/n))));if(j*8>=n)show(shown)}}
+ if(!tab||j<n)throw 0;show(shown)};
 const at=p=>Math.min(video.duration-.05,cl(p/END)*video.duration);
 const paint=p=>{bands.forEach((q,i)=>{const f=Math.min(.02,(q.b-q.a)/3),o=(i?ss(p,q.a,q.a+f):1)*(i<bands.length-1?1-ss(p,q.b-f,q.b):1);let k=cl((p-q.a)/.045);if(!i)k=Math.max(k,loadK);
  if(Math.abs(o-q.op)>.004||(o!==q.op&&(o===0||o===1))){q.op=o;q.el.style.opacity=o;q.el.style.visibility=o?'visible':'hidden'}
  if(Math.abs(k-q.k)>.008||(k!==q.k&&(k===0||k===1))){q.k=k;q.el.style.setProperty('--k',k.toFixed(3))}});
  const c=p<.02?1:0;if(cue.o!==c){cue.o=c;cue.style.opacity=c}};
-const tick=n=>{const dt=Math.min(100,n-(last||n));last=n;shown+=(target-shown)*(1-Math.pow(.84,dt/16.667));if(Math.abs(target-shown)<.0005){shown=target;raf=null;last=0}else raf=requestAnimationFrame(tick);seek(at(shown));paint(shown)};
+const tick=n=>{const dt=Math.min(100,n-(last||n));last=n;shown+=(target-shown)*(1-Math.pow(.84,dt/16.667));if(Math.abs(target-shown)<.0005){shown=target;raf=null;last=0}else raf=requestAnimationFrame(tick);show(shown);paint(shown)};
 const onS=()=>{target=prog();if(raf===null&&seen)raf=requestAnimationFrame(tick)};
 const fail=()=>stage.classList.add('video-failed');
 const load=async()=>{const ac=new AbortController();let wd=setTimeout(()=>ac.abort(),20000);
  const r=await fetch(SRC,{priority:'low',signal:ac.signal});if(!r.ok)throw 0;const tot=+r.headers.get('Content-Length')||BYTES,rd=r.body.getReader(),ch=[];let got=0,lr=0;
  for(;;){const{done,value}=await rd.read();if(done)break;clearTimeout(wd);wd=setTimeout(()=>ac.abort(),20000);ch.push(value);got+=value.length;const n=performance.now();if(n-lr>100){lr=n;ring.style.setProperty('--ld',Math.round(126*(1-cl(got/tot))))}}
  clearTimeout(wd);ring.style.setProperty('--ld',0);video.src=URL.createObjectURL(new Blob(ch,{type:'video/mp4'}));video.load();
- video.addEventListener('loadeddata',()=>{seek(Math.max(.01,at(prog())));stage.classList.add('video-ready')},{once:true})};
-const once=()=>{if(init)return;init=true;stage.querySelector('.poster').style.backgroundImage="url('assets/hero-poster.jpg')";let st=false;const go=()=>{if(!st){st=true;load().catch(fail)}};const im=new Image();im.onload=im.onerror=go;im.src='assets/hero-poster.jpg';setTimeout(go,4000);
+ video.addEventListener('loadeddata',()=>{if(kind===1)seek(Math.max(.01,at(prog())));stage.classList.add('video-ready')},{once:true})};
+const once=()=>{if(init&kind)return;const first=!init,M=kind===2,P=M?'assets/hero-mobile.jpg':'assets/hero-poster.jpg';init|=kind;stage.classList.remove('video-ready','video-failed');stage.querySelector('.poster').style.backgroundImage=`url('${P}')`;let st=false;const go=()=>{if(st)return;st=true;if(M&&navigator.connection&&navigator.connection.saveData)return fail();(M?loadM:load)().catch(()=>{if((kind===2)===M)fail()})};const im=new Image();im.onload=im.onerror=go;im.src=P;setTimeout(go,4000);if(!first)return;
  const t0=performance.now(),ease=n=>{loadK=cl((n-t0)/1300);loadK=1-(1-loadK)**3;paint(shown);if(loadK<1)requestAnimationFrame(ease)};requestAnimationFrame(ease)};
 const GATES=['(max-width:720px)','(orientation:portrait) and (max-width:1024px)','(orientation:portrait) and (pointer:coarse)','(orientation:landscape) and (pointer:coarse) and (max-height:560px)','(prefers-reduced-motion:reduce)'].map(q=>matchMedia(q));
-const mode=()=>{const still=GATES.some(m=>m.matches);if(still&&on){on=false;removeEventListener('scroll',onS);if(raf!==null){cancelAnimationFrame(raf);raf=null}}else if(!still&&!on){on=true;once();bands.forEach(b=>{b.op=b.k=-1});addEventListener('scroll',onS,{passive:true});shown=target=prog();paint(shown);seek(at(shown))}};
+const mode=()=>{const k=GATES[3].matches||GATES[4].matches?0:GATES.slice(0,3).some(m=>m.matches)?2:1;if(k===kind)return;kind=k;if(!k){on=false;removeEventListener('scroll',onS);if(raf!==null){cancelAnimationFrame(raf);raf=null}return}
+ if(!on){on=true;addEventListener('scroll',onS,{passive:true})}once();bands.forEach(b=>{b.op=b.k=-1});shown=target=prog();paint(shown);fd=-1;show(shown)};
 GATES.forEach(m=>m.addEventListener('change',mode));mode();
 const seenIO=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen&&on)onS()});seenIO.observe(hero);
 
